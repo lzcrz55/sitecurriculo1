@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Merriweather", serif;
+}
+
+/* BODY */
+body {
+  background: linear-gradient(120deg, #0f172a, #111827);
+  color: #e2e8f0;
+}
+
+/* LAYOUT */
+.container {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  background-color: #1e1e1e;
+  padding: 25px;
+  border-right: 1px solid #2d2d30;
+}
+
+/* FOTO */
+.profile-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 2px solid #3c3c3c;
+}
+
+/* NOME */
+.sidebar h1 {
+  color: #ffffff;
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+/* FUNÇÃO */
+.role {
+  color: #9ca3af;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* SEÇÕES SIDEBAR */
+.sidebar section {
+  margin-top: 25px;
+}
+
+.sidebar h3 {
+  margin-bottom: 10px;
+  color: #60a5fa;
+  font-size: 16px;
+}
+
+/* LINKS */
+a {
+  color: #4ec9b0;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* BADGES */
+.badge {
+  display: inline-block;
+  background-color: #2d2d30;
+  padding: 5px 10px;
+  border-radius: 8px;
+  margin: 5px 5px 0 0;
+  font-size: 12px;
+}
+
+/* CONTEÚDO PRINCIPAL */
+.main-content {
+  padding: 40px;
+}
+
+/* TÍTULOS */
+.main-content h2 {
+  color: #60a5fa;
+  margin-bottom: 15px;
+}
+
+/* PARÁGRAFOS */
+.main-content p {
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+/* ITENS (formação / projetos) */
+.item {
+  margin-bottom: 20px;
+}
+
+.item h3 {
+  color: #ffffff;
+  margin-bottom: 5px;
+}
+
+/* ESPAÇO ENTRE SEÇÕES */
+.main-content section {
+  margin-bottom: 30px;
+}
+
+.contact p {
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+@media(max-width: 768px){
+    .container{
+        grid-template-columns: 1fr;
+    }
+}
